@@ -3,6 +3,5 @@ node_modules
 src
 .gitattributes
 .gitignore
-tsconfig.eslint.json
 tsconfig.json
 test

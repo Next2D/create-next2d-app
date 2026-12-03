@@ -4,12 +4,12 @@
  */
 
 interface Colors {
-    isColorSupported: boolean;
-    red: (input: unknown) => string;
-    green: (input: unknown) => string;
-    cyan: (input: unknown) => string;
-    yellow: (input: unknown) => string;
-    bold: (input: unknown) => string;
+    "isColorSupported": boolean;
+    "red": (input: unknown) => string;
+    "green": (input: unknown) => string;
+    "cyan": (input: unknown) => string;
+    "yellow": (input: unknown) => string;
+    "bold": (input: unknown) => string;
 }
 
 const argv: string[] = process.argv || [];

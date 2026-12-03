@@ -7,8 +7,8 @@
  */
 
 interface Option {
-    flags: string;
-    description: string;
+    "flags": string;
+    "description": string;
 }
 
 class Command {

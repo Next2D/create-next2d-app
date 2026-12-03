@@ -40,7 +40,7 @@ const spawnSyncFn = (
 };
 
 type SpawnFn = typeof spawnFn & {
-    sync: typeof spawnSyncFn;
+    "sync": typeof spawnSyncFn;
 };
 
 const spawn: SpawnFn = spawnFn as SpawnFn;

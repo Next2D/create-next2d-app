@@ -4,7 +4,7 @@
 
 import pc from "./lib/colors.js";
 import Command from "./lib/command.js";
-import packageJson from "../package.json" with { type: "json" };
+import packageJson from "../package.json" with { "type": "json" };
 import path from "path";
 import validateProjectName from "./lib/validate.js";
 import { execSync } from "child_process";
@@ -142,8 +142,8 @@ const checkThatNpmCanReadCwd = (): boolean =>
 };
 
 interface NpmVersion {
-    hasMinNpm: boolean;
-    npmVersion: string;
+    "hasMinNpm": boolean;
+    "npmVersion": string;
 }
 
 /**
@@ -170,19 +170,19 @@ const checkNpmVersion = (): NpmVersion =>
 };
 
 interface Packages {
-    dependencies?: {
+    "dependencies"?: {
         [key: string]: string
     },
-    devDependencies?: {
+    "devDependencies"?: {
         [key: string]: string
     },
-    scripts?: {
+    "scripts"?: {
         [key: string]: string
     }
 }
 
 interface TemplateJson {
-    package? : Packages
+    "package"? : Packages
 }
 
 /**
