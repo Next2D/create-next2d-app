@@ -1,8 +1,8 @@
 {
   "name": "create-next2d-app",
-  "version": "2.6.0",
+  "version": "2.7.0",
   "description": "Create Next2D apps with no build configuration.",
-  "author": "Toshiyuki Ienaga<ienaga@next2d.app>",
+  "author": "Toshiyuki Ienaga <ienaga@next2d.app>",
   "license": "MIT",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -14,7 +14,7 @@
     "create-next2d-app"
   ],
   "scripts": {
-    "lint": "eslint src",
+    "lint": "oxlint --type-aware src",
     "release": "tsc",
     "test": "vitest run --coverage"
   },
@@ -29,16 +29,12 @@
     "create-next2d-app": "dist/index.js"
   },
   "devDependencies": {
-    "@eslint/eslintrc": "^3.3.7",
-    "@eslint/js": "^10.0.1",
-    "@types/node": "^26.6.6",
-    "@typescript-eslint/eslint-plugin": "^8.72.1",
-    "@typescript-eslint/parser": "^8.72.1",
-    "@vitest/coverage-v8": "^5.0.5",
-    "eslint": "^10.14.0",
-    "eslint-plugin-unused-imports": "^4.4.1",
-    "globals": "^17.14.0",
-    "typescript": "^6.0.3",
-    "vitest": "^5.0.5"
+    "@stylistic/eslint-plugin": "^6.0.1",
+    "@types/node": "^26.6.11",
+    "@vitest/coverage-v8": "^5.1.2",
+    "oxlint": "^1.96.0",
+    "oxlint-tsgolint": "^7.0.2009",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
   }
 }

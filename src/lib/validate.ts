@@ -29,10 +29,10 @@ const EXCLUSION_LIST: string[] = [
 ];
 
 interface ValidationResult {
-    validForNewPackages: boolean;
-    validForOldPackages: boolean;
-    warnings?: string[];
-    errors?: string[];
+    "validForNewPackages": boolean;
+    "validForOldPackages": boolean;
+    "warnings"?: string[];
+    "errors"?: string[];
 }
 
 const validate = (name: unknown): ValidationResult => {
